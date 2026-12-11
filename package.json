@@ -11,10 +11,10 @@
   },
   "dependencies": {
     "@atproto/api": "^0.23.2",
-    "hono": "^4.13.14"
+    "hono": "^4.13.23"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "typescript": "^7.0.2"
   },
   "overrides": {
